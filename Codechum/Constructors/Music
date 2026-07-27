@@ -1,0 +1,35 @@
+public class Music {
+    public int duration;
+    public String genre;
+    public char durationType;
+    
+    public Music(int duration, String genre){
+        this.duration = 0;
+        this.genre = "Unknown";
+    }
+    
+    public Music(int duration, String genre){
+        
+        this.duration = duration; 
+        this.genre = genre;
+        
+        
+    }
+    public Music(int duration, String genre, char durationType){
+        this.genre = genre;
+    
+        
+        switch(durationType){
+            case 'h':
+                this.duration = duration * 60;
+            case 'd':
+                this.duration = duration * 1440;
+                
+            case 'm':
+            default;
+                this.duration = duration;
+                break;
+        }
+        
+    }
+}
