@@ -2,7 +2,7 @@ package Exceptions;
 
 import java.util.Scanner;
 
-public class Main {
+public class Password {
     public static void main(String[] args) {
         try {
             String password = "weakpas";
