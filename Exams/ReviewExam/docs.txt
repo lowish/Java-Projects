@@ -1,0 +1,32 @@
+
+
+Inheritance with Constructor and Exception handling						
+Create a class named CarRental that contains fields that hold a renter’s name, zip code, size of the car rented, daily rental fee, length of rental in days, and total rental fee. The class contains a constructor that requires all the rental data except the daily rate and total fee, which are calculated based on the size of the car: economy at Php 1,702.53 per day, midsize at Php 2,213.46 per day, or full size at Php 2,469.50 per day. The class also includes a display() method that displays all the rental data. 
+Create a subclass named LuxuryCarRental. This class sets the rental fee at Php 4,621.02 per day and prompts the user to respond to the option of including a chauffeur at Php 11,754 more per day. Override the parent class display() method to include chauffeur fee information. 
+Write an application named UseCarRental that prompts the user for the data needed for a rental and creates an object of the correct type. Display the total rental fee. 
+Save the files as CarRental.java, LuxuryCarRental.java, and UseCarRental.java
+Correct Output:
+ 
+ 
+ 
+
+
+ 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+For the Lab Activity: (20 points)
+Add an exception handling thar has the following:
+•	For the car size choice menu, only 1,2,3,4,5 are accepted (Data not valid choice)
+•	For the rental number of days, only accepts 1 to 15 days only (rental days is too low or too high)
+•	For zip code, only accepts whole number from 1000 to 9999 (zip code is too low or zip code is too high)
+•	For car size, rental days and zip code accepts numeric value only (data is not numeric)
+Sample Out of Exception Handling:
+ 
+ 
+ 
+ 
+ 
+
+
+
+C
