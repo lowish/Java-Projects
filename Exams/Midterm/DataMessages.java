@@ -1,7 +1,7 @@
-package Exams.Midterm;
+package Midterm;
 
 public class DataMessages {
-    public static final String[] message = {
+    public static final String[] ERRORS = {
         "Data is not Numeric",
         "Customer number is too LOW",
         "Customer number is too HIGH",
