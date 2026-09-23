@@ -1,7 +1,7 @@
-package Exams.Midterm;
+package Midterm;
 
 public class DataException extends Exception {
-    public DataException(message) {
+    public DataException(String message) {
         super(message);
     }
 }
