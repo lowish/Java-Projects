@@ -1,3 +1,5 @@
+package Codechum.List;
+
 public class SalaryComputation{
     
     public static double computeSalary(double basicSalary){
