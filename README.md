@@ -1,9 +1,8 @@
 # Java Projects
 
-A collection of Java programming exercises, classroom activities, OOP examples,
-CodeChum practice programs, and exam projects. The repository is organized by
-topic so that each example can be studied and run independently where
-applicable.
+This repository contains Java programming exercises, classroom activities,
+object-oriented programming examples, CodeChum practice programs, and exam
+projects organized by topic for learning and practice.
 
 ## Contents
 
